@@ -1,0 +1,589 @@
+# Landing Page Completa – Bau Club Onlus
+
+Salva questo file come `index.html`.
+
+```html
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ombre a 4 zampe</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #fde7b8;
+      color: #333;
+      overflow-x: hidden;
+    }
+
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: rgba(255,255,255,0.95);
+      backdrop-filter: blur(10px);
+      z-index: 1000;
+      padding: 15px 30px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    }
+
+    nav {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo-area {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .logo-area img {
+      width: 60px;
+      height: 60px;
+      object-fit: contain;
+    }
+
+    .logo-area h2 {
+      font-size: 1.3em;
+    }
+
+    .menu {
+      display: flex;
+      gap: 25px;
+    }
+
+    .menu a {
+      text-decoration: none;
+      color: #333;
+      font-weight: bold;
+    }
+
+    .hero {
+      min-height: 100vh;
+      background-image: url('images/copertina.jpg');
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 120px 20px 60px;
+      position: relative;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.35);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      background: rgba(255,255,255,0.92);
+      max-width: 900px;
+      width: 100%;
+      padding: 60px 40px;
+      border-radius: 30px;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+      animation: fadeUp 0.9s ease;
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .hero-logo {
+      width: 130px;
+      height: 130px;
+      object-fit: contain;
+      margin-bottom: 25px;
+    }
+
+    h1 {
+      font-size: 3em;
+      margin-bottom: 20px;
+    }
+
+    .subtitle {
+      font-size: 1.2em;
+      color: #4CAF50;
+      font-weight: bold;
+      margin-bottom: 30px;
+    }
+
+    .hero-content p {
+      line-height: 1.8;
+      font-size: 1.08em;
+      margin-bottom: 20px;
+    }
+
+    section {
+      padding: 90px 20px;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 2.4em;
+      margin-bottom: 20px;
+    }
+
+    .section-text {
+      text-align: center;
+      max-width: 850px;
+      margin: 0 auto 50px;
+      line-height: 1.8;
+      font-size: 1.08em;
+    }
+
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      margin-top: 40px;
+    }
+
+    .info-card {
+      background: white;
+      padding: 35px 25px;
+      border-radius: 22px;
+      text-align: center;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+      transition: transform 0.25s ease;
+    }
+
+    .info-card:hover {
+      transform: translateY(-6px);
+    }
+
+    .dogs-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+
+    .dog-card {
+      background: white;
+      border-radius: 22px;
+      overflow: hidden;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+    }
+
+    .dog-card img {
+      width: 100%;
+      height: 280px;
+      object-fit: cover;
+    }
+
+    .dog-info {
+      padding: 25px;
+      text-align: center;
+    }
+
+    .social-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 25px;
+      margin-top: 40px;
+    }
+
+    .social-btn {
+      background: white;
+      padding: 30px 20px;
+      border-radius: 20px;
+      text-align: center;
+      text-decoration: none;
+      color: #333;
+      font-weight: bold;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+      transition: transform 0.25s ease;
+    }
+
+    .social-btn:hover {
+      transform: translateY(-6px);
+    }
+
+    iframe {
+      width: 100%;
+      height: 450px;
+      border: 0;
+      border-radius: 24px;
+      margin-top: 40px;
+    }
+
+    form {
+      background: white;
+      max-width: 800px;
+      margin: 40px auto 0;
+      padding: 40px;
+      border-radius: 25px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    input,
+    textarea {
+      width: 100%;
+      padding: 15px;
+      border-radius: 12px;
+      border: 1px solid #ccc;
+      font-size: 1em;
+    }
+
+    textarea {
+      min-height: 150px;
+      resize: vertical;
+    }
+
+    button {
+      background: #4CAF50;
+      color: white;
+      border: none;
+      padding: 15px 30px;
+      border-radius: 12px;
+      font-size: 1em;
+      cursor: pointer;
+      transition: opacity 0.25s ease;
+    }
+
+    button:hover {
+      opacity: 0.9;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px 20px;
+      background: white;
+      margin-top: 60px;
+    }
+
+    @media (max-width: 768px) {
+      nav {
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      .menu {
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+
+      h1 {
+        font-size: 2.2em;
+      }
+
+      .hero-content {
+        padding: 40px 25px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <nav>
+
+    <div class="logo-area">
+      <img src="images/logo.png" alt="Ombre a 4 zampe">
+      <h2>Ombre a 4 zampe</h2>
+    </div>
+
+    <div class="menu">
+      <a href="#storia">Chi Siamo</a>
+      <a href="#scopi">Missione</a>
+      <a href="#cani">I Nostri Cani</a>
+      <a href="#contatti">Contatti</a>
+    </div>
+
+  </nav>
+</header>
+
+<section class="hero">
+
+  <div class="hero-content">
+
+    <img src="images/logo.png" alt="Ombre a 4 zampe" class="hero-logo">
+
+    <h1>Ombre a 4 zampe 🐾</h1>
+
+    <div class="subtitle">
+      Ogni cane merita una seconda possibilità
+    </div>
+
+    <p>
+      Da anni ci occupiamo di recuperare, curare e proteggere cani abbandonati,
+      offrendo loro sicurezza, dignità e la possibilità di trovare finalmente una famiglia.
+    </p>
+
+    <p>
+      Ogni giorno lavoriamo per trasformare storie difficili in nuove partenze.
+    </p>
+
+  </div>
+
+</section>
+
+<section id="storia">
+  <div class="container">
+
+    <h2 class="section-title">La Nostra Storia ❤️</h2>
+
+    <p class="section-text">
+      Ombre a 4 zampe nasce dall'amore per gli animali e dalla volontà di combattere il randagismo nel Sud Sardegna.
+      Ogni giorno ci occupiamo di cani recuperati da situazioni di abbandono, offrendo cure, attenzioni e nuove possibilità.
+    </p>
+
+  </div>
+</section>
+
+<section id="scopi">
+  <div class="container">
+
+    <h2 class="section-title">I Nostri Obiettivi 🌿</h2>
+
+    <div class="cards-grid">
+
+      <div class="info-card">
+        <h3>Adozioni Consapevoli</h3>
+        <p>Trovare famiglie adatte ai nostri ospiti e accompagnare ogni adozione con attenzione.</p>
+      </div>
+
+      <div class="info-card">
+        <h3>Lotta al Randagismo</h3>
+        <p>Collaboriamo con enti e cittadini per ridurre il fenomeno dell'abbandono.</p>
+      </div>
+
+      <div class="info-card">
+        <h3>Benessere Animale</h3>
+        <p>Garantiamo cure veterinarie, alimentazione e sicurezza ai cani ospitati.</p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<section id="cani">
+  <div class="container">
+
+    <h2 class="section-title">I Nostri Ospiti 🐶</h2>
+
+    <div class="dogs-grid">
+
+      <div class="dog-card">
+        <img src="images/cane1.jpg" alt="Kevin">
+        <div class="dog-info">
+          <h3>Polly</h3>
+          <p>Dolcissimo e pieno di energia.</p>
+        </div>
+      </div>
+
+      <div class="dog-card">
+        <img src="images/cane2.jpg" alt="Lara">
+        <div class="dog-info">
+          <h3>Chiara</h3>
+          <p>Timida all'inizio, ma molto affettuosa.</p>
+        </div>
+      </div>
+
+      <div class="dog-card">
+        <img src="images/cane3.jpg" alt="Vasco">
+        <div class="dog-info">
+          <h3>Sandrino</h3>
+          <p>Un gigante buono in cerca di casa.</p>
+        </div>
+      </div>
+ 
+      <div class="dog-card">
+        <img src="images/cane3.jpg" alt="Vasco">
+        <div class="dog-info">
+          <h3>Sandrino</h3>
+          <p>Un gigante buono in cerca di casa.</p>
+        </div>
+      </div>
+
+      <div class="dog-card">
+        <img src="images/cane3.jpg" alt="Vasco">
+        <div class="dog-info">
+          <h3>Sandrino</h3>
+          <p>Un gigante buono in cerca di casa.</p>
+        </div>
+      </div>
+
+      <div class="dog-card">
+        <img src="images/cane3.jpg" alt="Vasco">
+        <div class="dog-info">
+          <h3>Sandrino</h3>
+          <p>Un gigante buono in cerca di casa.</p>
+        </div>
+      </div>
+
+      <div class="dog-card">
+        <img src="images/cane3.jpg" alt="Vasco">
+        <div class="dog-info">
+          <h3>Sandrino</h3>
+          <p>Un gigante buono in cerca di casa.</p>
+        </div>
+      </div>
+
+      <div class="dog-card">
+        <img src="images/cane3.jpg" alt="Vasco">
+        <div class="dog-info">
+          <h3>Sandrino</h3>
+          <p>Un gigante buono in cerca di casa.</p>
+        </div>
+      </div>
+
+      <div class="dog-card">
+        <img src="images/cane3.jpg" alt="Vasco">
+        <div class="dog-info">
+          <h3>Sandrino</h3>
+          <p>Un gigante buono in cerca di casa.</p>
+        </div>
+      </div>
+
+      <div class="dog-card">
+        <img src="images/cane3.jpg" alt="Vasco">
+        <div class="dog-info">
+          <h3>Sandrino</h3>
+          <p>Un gigante buono in cerca di casa.</p>
+        </div>
+      </div>
+
+      <div class="dog-card">
+        <img src="images/cane3.jpg" alt="Vasco">
+        <div class="dog-info">
+          <h3>Sandrino</h3>
+          <p>Un gigante buono in cerca di casa.</p>
+        </div>
+      </div>
+
+      <div class="dog-card">
+        <img src="images/cane3.jpg" alt="Vasco">
+        <div class="dog-info">
+          <h3>Sandrino</h3>
+          <p>Un gigante buono in cerca di casa.</p>
+        </div>
+      </div>
+
+      <div class="dog-card">
+        <img src="images/cane3.jpg" alt="Vasco">
+        <div class="dog-info">
+          <h3>Sandrino</h3>
+          <p>Un gigante buono in cerca di casa.</p>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<section>
+  <div class="container">
+
+    <h2 class="section-title">Seguici e Aiutaci 📲</h2>
+
+    <div class="social-grid">
+
+      <a href="https://www.facebook.com/profile.php?id=100064597123311" class="social-btn">
+        Facebook
+      </a>
+
+      <a href="https://www.instagram.com/rifugiogliamicidisusy/" class="social-btn">
+        Instagram
+      </a>
+
+      <a href="https://wa.me/393000000000" class="social-btn">
+        WhatsApp
+      </a>
+
+      <a href="https://paypal.com" class="social-btn">
+        PayPal
+      </a>
+
+    </div>
+
+  </div>
+</section>
+
+<section>
+  <div class="container">
+
+    <h2 class="section-title">Dove Trovarci 📍</h2>
+
+    <iframe
+      src="https://www.google.com/maps/place/39%C2%B028'16.3%22N+8%C2%B046'08.3%22E/@39.4714648,8.7686254,208m/data=!3m1!1e3!4m4!3m3!8m2!3d39.471198!4d8.768961?entry=ttu&g_ep=EgoyMDI2MDUxMi4wIKXMDSoASAFQAw%3D%3D"
+      allowfullscreen=""
+      loading="lazy">
+    </iframe>
+
+  </div>
+</section>
+
+<section id="contatti">
+  <div class="container">
+
+    <h2 class="section-title">Contattaci 💌</h2>
+
+    <form>
+
+      <div class="form-group">
+        <input type="text" placeholder="Nome e Cognome">
+      </div>
+
+      <div class="form-group">
+        <input type="email" placeholder="Email">
+      </div>
+
+      <div class="form-group">
+        <textarea placeholder="Scrivi il tuo messaggio..."></textarea>
+      </div>
+
+      <button type="submit">Invia Messaggio</button>
+
+    </form>
+
+  </div>
+</section>
+
+<footer>
+  Ombre a 4 zampe odv • Villacidro • Sud Sardegna 🐾
+</footer>
+
+</body>
+</html>
+```
+
+
+
