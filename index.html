@@ -13,6 +13,7 @@
       box-sizing: border-box;
     }
 
+
     body {
       font-family: Arial, sans-serif;
       background-color: #fde7b8;
@@ -30,6 +31,55 @@
       padding: 15px 30px;
       box-shadow: 0 2px 10px rgba(0,0,0,0.08);
     }
+
+.story-card {
+  background: white;
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+  margin-bottom: 30px;
+}
+
+.story-header {
+  position: relative;
+}
+
+.story-header img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+
+.story-info {
+  padding: 25px;
+  text-align: center;
+}
+
+.story-info h3 {
+  font-size: 1.5em;
+  margin-bottom: 15px;
+}
+
+.story-text {
+  line-height: 1.8;
+  margin-bottom: 25px;
+  text-align: left;
+}
+
+.adoption-photos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.adoption-photos img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 15px;
+}
 
     nav {
       max-width: 1200px;
@@ -116,6 +166,14 @@
       object-fit: contain;
       margin-bottom: 25px;
     }
+
+    .banner-img {
+  display: block;
+  margin: 0 auto 30px auto; /* centra l'immagine */
+  max-width: 100%;
+  width: 550px; /* regola la grandezza */
+  border-radius: 20px;
+}
 
     h1 {
       font-size: 3em;
@@ -310,7 +368,7 @@
   <nav>
 
     <div class="logo-area">
-      <img src="images/logo.jpg" alt="Ombre a 4 zampe">
+      <img src="images/logo2.jpg" alt="Ombre a 4 zampe">
       <h2>Ombre a 4 zampe</h2>
     </div>
 
@@ -319,6 +377,7 @@
       <a href="#scopi">Missione</a>
       <a href="#cani">I Nostri Cani</a>
       <a href="#contatti">Contatti</a>
+      <a href="#storie">Le Belle Storie ❤️</a>
     </div>
 
   </nav>
@@ -328,7 +387,7 @@
 
   <div class="hero-content">
 
-    <img src="images/logo.jpg" alt="Ombre a 4 zampe" class="hero-logo">
+    <img src="images/5x1000.jpeg" alt="polly" class="banner-img">
 
     <h1>Ombre a 4 zampe odv🐾</h1>
 
@@ -342,7 +401,8 @@
     </p>
 
     <p>
-      Ogni giorno lavoriamo per trasformare storie difficili in nuove partenze.
+      Ogni giorno lavoriamo per trasformare storie difficili in nuove partenze. Come puoi far parte della nostra squadra? Associazione Ombre a 4 zampe OdV
+Codice Fiscale: 91020430921
     </p>
 
   </div>
@@ -376,7 +436,7 @@
 
       <div class="info-card">
         <h3>Lotta al Randagismo</h3>
-        <p>Collaboriamo con enti e cittadini per ridurre il fenomeno dell'abbandono.</p>
+        <p>Ci impegniamo da decenni per cercare di contrastare il fenomeno del randagismo.</p>
       </div>
 
       <div class="info-card">
@@ -400,23 +460,23 @@
         <img src="images/polly.jpg" alt="polly">
         <div class="dog-info">
           <h3>Polly</h3>
-          <p>Dolcissimo e pieno di energia.</p>
+          
         </div>
       </div>
 
       <div class="dog-card">
-        <img src="images/achille.jpg" alt="achille">
+        <img src="images/achi.jpeg" alt="achille">
         <div class="dog-info">
           <h3>Achille</h3>
-          <p>Timido all'inizio, ma molto affettuoso e coccolone.</p>
+          
         </div>
       </div>
 
       <div class="dog-card">
-        <img src="images/caramello.jpg" alt="caramello">
+        <img src="images/caramello3.jpeg" alt="caramello">
         <div class="dog-info">
           <h3>Caramello</h3>
-          <p>Un gigante buono in cerca di casa.</p>
+          
         </div>
       </div>
  
@@ -424,23 +484,17 @@
         <img src="images/dodo.jpg" alt="dodo">
         <div class="dog-info">
           <h3>Dodo</h3>
-          <p>Un gigante buono in cerca di casa.</p>
+          
         </div>
       </div>
 
-      <div class="dog-card">
-        <img src="images/fidel.jpg" alt="fidel">
-        <div class="dog-info">
-          <h3>Fidel</h3>
-          <p>Un gigante buono in cerca di casa.</p>
-        </div>
-      </div>
+    
 
       <div class="dog-card">
         <img src="images/pietrina.jpg" alt="pietrina">
         <div class="dog-info">
           <h3>Pietrina</h3>
-          <p>Un gigante buono in cerca di casa.</p>
+          
         </div>
       </div>
 
@@ -448,63 +502,380 @@
         <img src="images/zeus.jpg" alt="zeus">
         <div class="dog-info">
           <h3>zeus</h3>
-          <p>Un gigante buono in cerca di casa.</p>
+          
         </div>
       </div>
 
       <div class="dog-card">
-        <img src="images/cane3.jpg" alt="Vasco">
+        <img src="images/sandrino3.jpeg" alt="Vasco">
         <div class="dog-info">
           <h3>Sandrino</h3>
-          <p>Un gigante buono in cerca di casa.</p>
+        
         </div>
       </div>
 
       <div class="dog-card">
-        <img src="images/cane3.jpg" alt="Vasco">
+        <img src="images/lapo2.jpeg" alt="Vasco">
         <div class="dog-info">
-          <h3>Sandrino</h3>
-          <p>Un gigante buono in cerca di casa.</p>
+          <h3>Lapo</h3>
+          
         </div>
       </div>
 
       <div class="dog-card">
-        <img src="images/cane3.jpg" alt="Vasco">
+        <img src="images/luciog.jpeg" alt="Vasco">
         <div class="dog-info">
-          <h3>Sandrino</h3>
-          <p>Un gigante buono in cerca di casa.</p>
+          <h3>Lucio</h3>
+          
         </div>
       </div>
 
       <div class="dog-card">
-        <img src="images/cane3.jpg" alt="Vasco">
+        <img src="images/pepe.jpg" alt="Vasco">
         <div class="dog-info">
-          <h3>Sandrino</h3>
-          <p>Un gigante buono in cerca di casa.</p>
+          <h3>Pepe</h3>
+          
         </div>
       </div>
 
       <div class="dog-card">
-        <img src="images/cane3.jpg" alt="Vasco">
+        <img src="images/zenzero.jpeg" alt="Vasco">
         <div class="dog-info">
-          <h3>Sandrino</h3>
-          <p>Un gigante buono in cerca di casa.</p>
+          <h3>Zenzero</h3>
+          
         </div>
       </div>
 
       <div class="dog-card">
-        <img src="images/cane3.jpg" alt="Vasco">
+        <img src="images/dream2.jpeg" alt="Vasco">
         <div class="dog-info">
-          <h3>Sandrino</h3>
-          <p>Un gigante buono in cerca di casa.</p>
+          <h3>Dream</h3>
+          
         </div>
       </div>
+
+      <div class="dog-card">
+        <img src="images/pongo.jpg" alt="Vasco">
+        <div class="dog-info">
+          <h3>Pongo</h3>
+          
+        </div>
+      </div>
+
+      <div class="dog-card">
+        <img src="images/peggy2.jpeg" alt="Vasco">
+        <div class="dog-info">
+          <h3>Peggy</h3>
+          
+        </div>
+      </div>
+
+      <div class="dog-card">
+        <img src="images/svevag.jpeg" alt="Vasco">
+        <div class="dog-info">
+          <h3>Sveva</h3>
+          
+        </div>
+      </div>
+
+      <div class="dog-card">
+        <img src="images/mimosa.jpeg" alt="Vasco">
+        <div class="dog-info">
+          <h3>Mimosa</h3>
+          
+        </div>
+      </div>
+
+      <div class="dog-card">
+        <img src="images/tuna2.jpeg" alt="Vasco">
+        <div class="dog-info">
+          <h3>Fortuna</h3>
+          
+        </div>
+      </div>
+
+       <div class="dog-card">
+        <img src="images/spin.jpeg" alt="Vasco">
+        <div class="dog-info">
+          <h3>Spin</h3>
+         
+        </div>
+      </div>
+
+       <div class="dog-card">
+        <img src="images/mirto4.jpeg" alt="Vasco">
+        <div class="dog-info">
+          <h3>Mirto</h3>
+          
+        </div>
+      </div>
+
+       <div class="dog-card">
+        <img src="images/brandy4.jpeg" alt="Vasco">
+        <div class="dog-info">
+          <h3>Brandy</h3>
+          
+        </div>
+      </div>
+
+       <div class="dog-card">
+        <img src="images/filippo.jpeg" alt="Vasco">
+        <div class="dog-info">
+          <h3>Filippo</h3>
+          
+        </div>
+      </div>
+
+       <div class="dog-card">
+        <img src="images/guglielmo.jpg" alt="Vasco">
+        <div class="dog-info">
+          <h3>Guglielmo</h3>
+          
+        </div>
+      </div>
+
+       
+
+       <div class="dog-card">
+        <img src="images/maggie.jpeg" alt="Vasco">
+        <div class="dog-info">
+          <h3>Maggie</h3>
+         
+        </div>
+      </div>
+
+       <div class="dog-card">
+        <img src="images/malfalda 2.jpeg" alt="Vasco">
+        <div class="dog-info">
+          <h3>Mafalda</h3>
+          
+        </div>
+      </div>
+
+       <div class="dog-card">
+        <img src="images/chiara2.jpeg" alt="Vasco">
+        <div class="dog-info">
+          <h3>Chiara</h3>
+          
+        </div>
+      </div>
+
+       <div class="dog-card">
+        <img src="images/dor.jpeg" alt="Vasco">
+        <div class="dog-info">
+          <h3>Dora</h3>
+          
+        </div>
+      </div>
+
+       <div class="dog-card">
+        <img src="images/billy.jpeg" alt="Vasco">
+        <div class="dog-info">
+          <h3>Billy</h3>
+          
+        </div>
+      </div>
+
+       <div class="dog-card">
+        <img src="images/big.jpeg" alt="Vasco">
+        <div class="dog-info">
+          <h3>Big</h3>
+          
+        </div>
+      </div>
+
+       <div class="dog-card">
+        <img src="images/bruce.jpeg" alt="Vasco">
+        <div class="dog-info">
+          <h3>Bruce</h3>
+          
+        </div>
+      </div>
+
+       <div class="dog-card">
+        <img src="images/alberto (2).jpeg" alt="Vasco">
+        <div class="dog-info">
+          <h3>Alberto</h3>
+          
+        </div>
+      </div>
+
+       <div class="dog-card">
+        <img src="images/roberto.jpeg" alt="Vasco">
+        <div class="dog-info">
+          <h3>roberto</h3>
+          
+        </div>
+      </div>
+
+       <div class="dog-card">
+        <img src="images/nikki.jpeg" alt="Vasco">
+        <div class="dog-info">
+          <h3>Nikki</h3>
+          
+        </div>
+      </div>
+       <div class="dog-card">
+        <img src="images/gilda.jpeg" alt="Vasco">
+        <div class="dog-info">
+          <h3>Gilda</h3>
+          
+        </div>
+      </div>
+
+       <div class="dog-card">
+        <img src="images/bimba.jpg" alt="Vasco">
+        <div class="dog-info">
+          <h3>Bimba</h3>
+         
+        </div>
+
+      </div>
+       <div class="dog-card">
+        <img src="images/alex2.jpeg" alt="Vasco">
+        <div class="dog-info">
+          <h3>Alex</h3>
+          
+        </div>
+      </div>
+
+       <div class="dog-card">
+        <img src="images/rose.jpeg" alt="Vasco">
+        <div class="dog-info">
+          <h3>Rose</h3>
+          
+        </div>
+      </div>
+
+       <div class="dog-card">
+        <img src="images/zac.jpeg" alt="Vasco">
+        <div class="dog-info">
+          <h3>Zac</h3>
+          
+        </div>
+      </div>
+
+       <div class="dog-card">
+        <img src="images/valentina.jpeg" alt="Vasco">
+        <div class="dog-info">
+          <h3>Vale</h3>
+          
+        </div>
+      </div>
+
+      <div class="dog-card">
+        <img src="images/angelica2.jpeg" alt="Vasco">
+        <div class="dog-info">
+          <h3>Angelica</h3>
+          <p>Non solo cani, qui ci siamo anche noi</p>
+        </div>
+      </div>
+
+      <div class="dog-card">
+        <img src="images/musetta.jpeg" alt="Vasco">
+        <div class="dog-info">
+          <h3>Musetta</h3>
+          <p>Non solo cani, qui ci siamo anche noi</p>
+        </div>
+      </div>
+
+      <div class="dog-card">
+        <img src="images/batman.jpeg" alt="Vasco">
+        <div class="dog-info">
+          <h3>Batman</h3>
+          <p>Non solo cani, qui ci siamo anche noi</p>
+        </div>
+      </div>
+
+      <div class="dog-card">
+        <img src="images/robin.jpeg" alt="Vasco">
+        <div class="dog-info">
+          <h3>Robin</h3>
+          <p>Non solo cani, qui ci siamo anche noi</p>
+        </div>
+      </div>
+
+      <div class="dog-card">
+        <img src="images/candy.jpeg" alt="Vasco">
+        <div class="dog-info">
+          <h3>Candy</h3>
+          <p>Non solo cani, qui ci siamo anche noi</p>
+        </div>
+      </div>
+
 
     </div>
 
   </div>
 </section>
+<section id="storie">
+  <div class="container">
 
+    <h2 class="section-title">Le Belle Storie ❤️</h2>
+
+    <p class="section-text">
+      Ogni adozione è una nuova vita che comincia.
+      Qui raccogliamo i ricordi dei nostri ospiti
+      che hanno trovato una famiglia e una casa per sempre.
+    </p>
+
+    <div class="cards-grid">
+
+      <!-- INIZIO SCHEDA CANE -->
+
+      <div class="story-card">
+
+        <div class="story-header">
+
+          <img src="images/fidel2.jpeg"
+               alt="Nome cane al rifugio">
+
+          
+
+        </div>
+
+        <div class="story-info">
+
+          <h3>Fidel 🐾</h3>
+
+          <div class="story-text">
+
+            <p>
+              La storia di questa adozione inizia 10 anni fa quando una ragazza decide di adottare una cucciola di 2 anni arrivata al rifugio con il fratello e una sorella. Fidel, nero e maschio rimane il solo al rifugio. Passano gli anni e invecchia al rifugio sino a quando qualche mese fa a luglio 2026 arriva la chiamata che speriamo sempre arrivi per tutti i nostri ospiti. La ragazza non ha mai smesso di pensare a lui e ora è pronta a dargli una nuova vita. 
+              Passano i mesi e Fidel impara tutto ciò di cui è stato privato finora. Passeggiate, tante coccole e soprattutto tante esperienze diverse. E' cosi arrivato il momento della partenza e questo natale sarà il suo primo natale in casa, amato e con la sorella.
+            </p>
+
+            <p>
+              Fidel ci manda i suoi saluti dalla Val di Susa. Fa quotidianamente tante passeggiate nei boschi e la sera si gode il caldo del cammino.
+            </p>
+
+          </div>
+
+          <h4>La sua nuova vita 🏡</h4>
+
+          <div class="adoption-photos">
+
+            <img src="images/fidelad1.jpg"
+                 alt="Il cane nella sua nuova casa">
+
+            <img src="images/fidelad2.jpg"
+                 alt="Il cane con la sua famiglia">
+
+            <img src="images/fidelad3.jpg"
+                 alt="Un momento della nuova vita">
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- FINE SCHEDA CANE -->
+
+    </div>
+
+  </div>
+</section>
 <section>
   <div class="container">
 
@@ -525,31 +896,35 @@
         ombreaquattrozampe@yahoo.it
       </a>
 
+      
+     
+
+       <a href="" class="social-btn">
+        Iban IT20 Q030 6909 6061 0000 0401 840 intestato a 'Associazione Ombre a 4 zampe OdV'.
+        
+      </a>
+
     </div>
 
   </div>
 </section>
 
-<section>
-  <div class="container">
 
-    <h2 class="section-title">Dove Trovarci 📍</h2>
-
-    <iframe
-      src="https://www.google.com/maps/place/39%C2%B028'16.3%22N+8%C2%B046'08.3%22E/@39.4714648,8.7686254,208m/data=!3m1!1e3!4m4!3m3!8m2!3d39.471198!4d8.768961?entry=ttu&g_ep=EgoyMDI2MDUxMi4wIKXMDSoASAFQAw%3D%3D"
-      allowfullscreen=""
-      loading="lazy">
-    </iframe>
-
-  </div>
-</section>
 
 <section id="contatti">
   <div class="container">
-
+ <div class="social-grid"> 
     <h2 class="section-title">Contattaci 💌</h2>
-
    
+    <a href="" class="social-btn">
+        Telefono 334 258 0675
+      </a>
+
+      <a href="" class="social-btn">
+        Email ombreaquattrozampe@yahoo.it 
+        
+      </a>
+ </div>
 
   </div>
 </section>
